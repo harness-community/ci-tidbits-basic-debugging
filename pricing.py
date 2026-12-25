@@ -8,4 +8,4 @@ def total(prices):
 
 def after_discount(price, percent):
     """Take a percentage off the price."""
-    return price - percent
+    return price - price * percent / 100
